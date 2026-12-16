@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TJD Web | Criação de sites sob encomenda</title>
+    <meta name="description" content="A TJD é uma empresa independente especializada na criação de sites sob encomenda: vitrines virtuais, lojas para pequenas empresas e muito mais.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="topo__conteudo">
+            <a class="marca" href="#inicio" aria-label="TJD Web, ir para o início">TJD<span>WEB</span></a>
+
+            <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">
+                Menu
+            </button>
+
+            <nav class="menu" id="menu" aria-label="Principal">
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#como-funciona">Como funciona</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="hero__texto">
+                <h1>O lugar onde suas ideias viram realidade</h1>
+                <p>
+                    A TJD é uma empresa independente especializada na criação de sites sob encomenda:
+                    de vitrines virtuais e lojas para pequenas empresas a quaisquer outros pedidos.
+                </p>
+                <div class="hero__acoes">
+                    <a class="botao botao--roxo" href="contato.html">Começar meu projeto</a>
+                    <a class="botao botao--contorno" href="#servicos">Ver o que fazemos</a>
+                </div>
+            </div>
+
+            <div class="hero__vitrine">
+                <div class="logo-card" id="logoCard">
+                    <img class="logo" src="logo.png" alt="Logo da TJD Web">
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section class="secao" id="servicos">
+            <h2>O que fazemos</h2>
+
+            <div class="cartoes">
+                <article class="cartao">
+                    <h3>Vitrines virtuais</h3>
+                    <p>Uma presença online para mostrar sua marca e seus trabalhos.</p>
+                </article>
+
+                <article class="cartao">
+                    <h3>Lojas para pequenas empresas</h3>
+                    <p>Um lugar para vender seus produtos pela internet.</p>
+                </article>
+
+                <article class="cartao">
+                    <h3>Sob encomenda</h3>
+                    <p>Tem outra ideia em mente? Criamos o site do jeito que você precisa.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- COMO FUNCIONA -->
+        <section class="secao secao--fluxo" id="como-funciona">
+            <h2>Como funciona</h2>
+
+            <ol class="fluxo">
+                <li class="etapa">
+                    <div class="no no--terminal">Cliente contrata a TJD</div>
+                </li>
+
+                <li class="etapa">
+                    <div class="no no--decisao">
+                        <svg class="losango" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true">
+                            <polygon points="100,1 199,50 100,99 1,50"></polygon>
+                        </svg>
+                        <span>O cliente tem um design em mente?</span>
+                    </div>
+
+                    <div class="ramos">
+                        <div class="ramo">
+                            <span class="rotulo">Sim</span>
+                            <div class="no no--processo">Discutimos os detalhes, prazos e preço</div>
+                        </div>
+                        <div class="ramo">
+                            <span class="rotulo">Não</span>
+                            <div class="no no--processo">A TJD cria um design com base no pedido e nas inspirações do cliente</div>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="etapa etapa--junta">
+                    <div class="no no--processo">A TJD começa a produção, sempre atualizando o cliente sobre o andamento do site para buscar a aprovação durante o desenvolvimento</div>
+                </li>
+
+                <li class="etapa">
+                    <div class="no no--terminal">Site pronto</div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="secao" id="contato">
+            <div class="chamada">
+                <h2>Vamos tirar sua ideia do papel?</h2>
+                <p>Conte o que você precisa e a gente monta o site sob medida.</p>
+                <a class="botao botao--branco" href="contato.html">Falar com a TJD</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>© 2026 TJD Web. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="JS.js"></script>
+</body>
+</html>
